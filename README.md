@@ -1,65 +1,22 @@
 # DSA Solutions - 3rd Semester Study Material with Solutions
 
+[![GitHub](https://img.shields.io/badge/GitHub-Kushwaha--suman-blue?logo=github)](https://github.com/Kushwaha-suman) 
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-April%202026-brightgreen)]()
+
 A comprehensive collection of **solved important questions** for Data Structures and Algorithms from Tribhuvan University CSIT examinations (2074-2081). Each solution includes algorithm explanations, C code implementations, complete trace examples, and complexity analysis.
 
 ---
 
-## 📚 Repository Structure
+## 📖 Table of Contents
 
-```
-dsa-solutions/
-├── README.md                           (This file - main overview)
-├── .gitignore                          (Git ignore file)
-│
-├── docs/                               (📖 All documentation)
-│   ├── START_HERE.md                   ← 🚀 Begin here! (5-min orientation)
-│   ├── STUDY_GUIDE.md                  ← 📚 Complete study roadmap
-│   ├── QUICK_REFERENCE.md              ← 📋 Formulas cheat sheet
-│   ├── COMPLETE_INDEX.md               ← ⭐ Full index & exam strategy
-│   ├── FAQ.md                          ← ❓ Frequently asked questions
-│   ├── PROJECT_SUMMARY.md              ← 📊 Detailed overview
-│   ├── NEXT_STEPS.md                   ← 🎯 Career & learning path
-│   └── ABOUT_ME.md                     ← 👤 Creator profile & contact
-│
-└── solutions/                          (💡 All solved problems by unit)
-    ├── Unit-1-Introduction/
-    │   └── unit_1_solved_answers.md    (3/10 questions - 30% complete)
-    │
-    ├── Unit-2-Stack/
-    │   ├── infix_to_postfix_conversion.md    ✓ [10 marks] Must prepare
-    │   └── postfix_evaluation.md            ✓ [5 marks] Evaluation logic
-    │
-    ├── Unit-3-Queue/
-    │   └── unit_3_solved_answers.md
-    │
-    ├── Unit-4-Recursion/
-    │   ├── tower_of_hanoi.md           ✓ [5 marks] Must prepare
-    │   ├── fibonacci.md                ✓ [5 marks] With memoization
-    │   ├── factorial.md                ✓ [5 marks] Simple recursion
-    │   └── unit_4_additional_answers.md
-    │
-    ├── Unit-5-Linked-Lists/
-    │   └── unit_5_solved_answers.md
-    │
-    ├── Unit-6-Sorting/
-    │   ├── quick_sort.md               ✓ [10 marks] Must prepare
-    │   ├── merge_sort.md               ✓ [10 marks] Guaranteed O(nlogn)
-    │   ├── heap_sort.md                ✓ [10 marks] Complete trace
-    │   └── unit_6_solved_answers.md
-    │
-    ├── Unit-7-Searching-Hashing/
-    │   ├── binary_search.md            ✓ [5 marks] O(logn) search
-    │   ├── collision_resolution.md     ✓ [5 marks] Must prepare
-    │   └── unit_7_solved_answers.md
-    │
-    └── Unit-8-Trees-Graphs/
-        ├── binary_search_tree.md       ✓ [10 marks] Insert/Delete
-        ├── dijkstra_algorithm.md       ✓ [5-10 marks] Shortest path
-        ├── kruskal_algorithm.md        ✓ [5-10 marks] Must prepare
-        ├── prim_algorithm.md           ✓ [5-10 marks] MST variant
-        ├── bfs_dfs.md                  ✓ [5 marks] Graph traversals
-        └── unit_8_solved_answers.md
-```
+- [Quick Start](#-quick-start)
+- [Repository Structure](#-repository-structure)
+- [Features & Statistics](#-features--statistics)
+- [What Each Solution Contains](#-what-each-solution-contains)
+- [How to Use This Repository](#-how-to-use-this-repository)
+- [About the Creator](#-about-the-creator)
+- [Support](#-support)
 
 ---
 
@@ -67,205 +24,210 @@ dsa-solutions/
 
 **New to this repository?** Follow these steps:
 
-1. **[Read START_HERE.md](docs/START_HERE.md)** — 5-minute orientation (start here!)
-2. **[Follow STUDY_GUIDE.md](docs/STUDY_GUIDE.md)** — Complete learning roadmap
-3. **[Use QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md)** — Formulas & quick lookup
-4. **[Browse solutions/](solutions/)** — Navigate units by topic
+1. **[Read START_HERE.md](docs/START_HERE.md)** → 5-minute orientation
+2. **[Follow STUDY_GUIDE.md](docs/STUDY_GUIDE.md)** → Complete learning roadmap
+3. **[Check QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md)** → Formulas & quick lookup
+4. **[Browse solutions/](solutions/)** → Navigate units by topic
 
-✨ **Starred first time?** Please give this repo a ⭐ to show support!
-
----
+> 💡 **Tip:** If you have only 2 hours, use [QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md) and focus on Tier 1 topics!
 
 ---
 
-## 📊 **Statistics**
-
-- **Total Solutions**: 15 topics
-- **Total Marks Covered**: ~95 marks (out of ~75 exam marks)
-- **Code Examples**: 10+ C implementations
-- **Trace Examples**: 20+ detailed traces
-- **Complexity Analysis**: All algorithms analyzed
-- **Estimated Study Time**: 20-30 hours for mastery
-
----
-
-## ✨ **What Each Solution Contains**
-
-Every solution markdown file includes:
-
-- ✅ **Problem Statement** - Clear question definition with examples
-- ✅ **Concept Overview** - Why and how the algorithm works
-- ✅ **Algorithm** - Detailed pseudocode with explanation
-- ✅ **C Code** - Complete, compilable implementation
-- ✅ **Trace Example** - Step-by-step execution with intermediate states
-- ✅ **Trace Table** - Formatted table showing progression
-- ✅ **Visual Diagrams** - Tree/graph representations when applicable
-- ✅ **Complexity Analysis** - Time & Space complexity with examples
-- ✅ **Comparison Table** - With alternative algorithms
-- ✅ **Key Points** - Must-remember facts for exam
-- ✅ **Common Mistakes** - What NOT to do
-- ✅ **Related Problems** - Links to connected topics
-- ✅ **Exam Answer Template** - How to structure answers
-
----
-
-## 🚀 **How to Use This Repository**
-
-### **For Quick Learning (1-2 hours)**
-1. Read [docs/QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md) — Cheat sheet format
-2. Browse [solutions/](solutions/) for Tier 1 topics only
-3. Review complexity tables
-
-### **For Deep Learning (10-20 hours)**
-1. Start with [docs/COMPLETE_INDEX.md](docs/COMPLETE_INDEX.md) — Strategy guide
-2. Read priority solutions in detail from [solutions/](solutions/)
-3. Code implementations yourself
-4. Trace multiple examples
-5. Solve practice questions from your notes
-
-### **For Exam Preparation (20-30 hours)**
-1. Review [docs/QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md) regularly
-2. Study [docs/COMPLETE_INDEX.md](docs/COMPLETE_INDEX.md) for connections
-3. Do timed practice traces
-4. Memorize key points for each algorithm
-5. Practice writing answers under time pressure
-
-### **Final Week Before Exam**
-1. Focus on Tier 1 topics only from [solutions/](solutions/)
-2. Review complexity analysis
-3. Practice old exam questions
-4. Time yourself on trace examples
-5. Use [docs/QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md) for last-minute review
-
----
-
-## 📚 **Topic Dependencies**
+## 📚 Repository Structure
 
 ```
-Stack Basics
-├── Infix to Postfix ──→ Postfix Evaluation
-└── Stack Applications
-
-Recursion Basics
-├── Factorial
-├── Fibonacci ──→ Dynamic Programming
-└── Tower of Hanoi
-
-Sorting Fundamentals
-├── QuickSort ──→ Partition
-├── MergeSort ──→ Merge
-└── HeapSort ──→ Heap Structure
-
-Searching
-├── Linear Search
-└── Binary Search ──→ Divide & Conquer
-
-Hashing
-└── Collision Resolution Techniques
-
-Graphs
-├── BFS ──→ Dijkstra (Single Source)
-├── DFS ──→ Topological Sort
-├── MST ──→ Kruskal & Prim's
-└── Shortest Paths
-
-Trees
-├── BST ──→ AVL, Red-Black
-├── Heap ──→ Heap Sort, Priority Queue
-└── Tree Traversals ──→ BFS/DFS
+dsa-solutions/
+├── README.md                      (This file - main overview)
+├── .gitignore                     (Git ignore rules)
+│
+├── docs/                          (📖 ALL DOCUMENTATION)
+│   ├── START_HERE.md              ← 🚀 BEGIN HERE (5-min orientation)
+│   ├── STUDY_GUIDE.md             ← 📚 Study roadmap with timeline
+│   ├── QUICK_REFERENCE.md         ← 📋 Formulas cheat sheet
+│   ├── COMPLETE_INDEX.md          ← ⭐ Full index & exam strategy
+│   ├── FAQ.md                     ← ❓ Common questions answered
+│   ├── PROJECT_SUMMARY.md         ← 📊 Detailed project overview
+│   ├── NEXT_STEPS.md              ← 🎯 Career & learning path
+│   └── ABOUT_ME.md                ← 👤 Creator profile & contact
+│
+└── solutions/                     (💡 ALL SOLVED PROBLEMS)
+    ├── Unit-1-Introduction/
+    │   └── unit_1_solved_answers.md
+    │
+    ├── Unit-2-Stack/
+    │   ├── infix_to_postfix_conversion.md      [10 marks] ⭐ MUST PREPARE
+    │   └── postfix_evaluation.md               [5 marks]
+    │
+    ├── Unit-3-Queue/
+    │   └── unit_3_solved_answers.md
+    │
+    ├── Unit-4-Recursion/
+    │   ├── tower_of_hanoi.md                   [5 marks] ⭐ MUST PREPARE
+    │   ├── fibonacci.md                        [5 marks]
+    │   ├── factorial.md                        [5 marks]
+    │   └── unit_4_additional_answers.md
+    │
+    ├── Unit-5-Linked-Lists/
+    │   └── unit_5_solved_answers.md
+    │
+    ├── Unit-6-Sorting/
+    │   ├── quick_sort.md                       [10 marks] ⭐ MUST PREPARE
+    │   ├── merge_sort.md                       [10 marks]
+    │   ├── heap_sort.md                        [10 marks]
+    │   └── unit_6_solved_answers.md
+    │
+    ├── Unit-7-Searching-Hashing/
+    │   ├── binary_search.md                    [5 marks]
+    │   ├── collision_resolution.md             [5 marks] ⭐ MUST PREPARE
+    │   └── unit_7_solved_answers.md
+    │
+    └── Unit-8-Trees-Graphs/
+        ├── binary_search_tree.md               [10 marks]
+        ├── dijkstra_algorithm.md               [5-10 marks] ⭐ MUST PREPARE
+        ├── kruskal_algorithm.md                [5-10 marks] ⭐ MUST PREPARE
+        ├── prim_algorithm.md                   [5-10 marks]
+        ├── bfs_dfs.md                          [5 marks]
+        └── unit_8_solved_answers.md
 ```
 
 ---
 
-## 🏆 **Top Tips for Success**
+## 📊 Features & Statistics
 
-1. **Master the Traces** - Spend 70% time on tracing, 30% on theory
-2. **Understand Complexity** - Know WHY each algorithm is fast/slow
-3. **Practice Coding** - Type code yourself, don't just read
-4. **Compare Algorithms** - Know when to use which algorithm
-5. **Time Management** - Quick Sort & Dijkstra = high value
-6. **Partial Marks** - Correct approach gets marks even if trace incomplete
-7. **Notation Matters** - Use proper pseudocode format in exam
-8. **Answer Template** - Follow consistent structure for all answers
-
----
-
-## 📖 **For Exam** 
-
-**Total: 75 Marks** (3 hours)
-
-```
-Part A: Long Questions (30 marks)
-- 3 questions × 10 marks
-- Min 30 mins recommended per question
-- Must prepare: Infix→Postfix, Quick Sort, 1 MST, BST/Dijkstra
-
-Part B: Short Questions (45 marks)
-- 9 questions × 5 marks  
-- ~5 mins per question
-- Must prepare: All Tier 1 & 2 short questions
-```
+| Feature | Details |
+|---------|---------|
+| **Total Solutions** | 15 key topics |
+| **Total Marks Covered** | ~95 marks (out of 75 exam marks) |
+| **Code Examples** | 10+ C implementations |
+| **Trace Examples** | 20+ detailed step-by-step traces |
+| **Complexity Analysis** | All algorithms analyzed (Best, Average, Worst) |
+| **Visual Diagrams** | Tree & graph representations |
+| **Comparison Tables** | Alternative algorithms compared |
+| **Study Time** | 20-30 hours for complete mastery |
 
 ---
 
-## ✅ **Verification Checklist**
+## ✨ What Each Solution Contains
 
-Before exam, verify you can:
+Every solution markdown file is **comprehensive** and includes:
 
-- [ ] Write Quick Sort algorithm from memory
-- [ ] Trace Infix to Postfix for complex expressions
-- [ ] Explain Collision Resolution with examples
-- [ ] Solve Tower of Hanoi for 4-5 disks
-- [ ] Apply Kruskal's with Union-Find
-- [ ] Execute Dijkstra's distance updates
-- [ ] Merge Sort with complete divide-merge
-- [ ] Build and sort heap
-- [ ] Trace BST operations
-- [ ] Distinguish BFS vs DFS correctly
-- [ ] Explain all complexities: Best, Avg, Worst
-- [ ] Compare similar algorithms
-
----
-
-## 📜 **Disclaimer**
-
-These solutions are created for **educational purposes only** based on:
-- Official TU CSIT question papers (2074-2081)
-- Standard DSA textbooks
-- Academic resources and best practices
-
-**Use these as study aids**. Always:
-- Verify solutions independently
-- Practice coding implementations
-- Understand concepts, don't just memorize
-- Reference original textbooks for deeper learning
+✅ **Problem Statement** — Clear question with examples  
+✅ **Concept Overview** — Why and how the algorithm works  
+✅ **Algorithm** — Detailed pseudocode with step-by-step explanation  
+✅ **C Code** — Complete, compilable implementation  
+✅ **Trace Example** — Full step-by-step execution with states  
+✅ **Trace Table** — Formatted table showing progression  
+✅ **Visual Diagrams** — Tree/graph representations when applicable  
+✅ **Complexity Analysis** — Time & Space complexity with examples  
+✅ **Comparison Table** — vs alternative algorithms  
+✅ **Key Points** — Must-remember facts for exam  
+✅ **Common Mistakes** — What NOT to do  
+✅ **Related Problems** — Links to connected topics  
+✅ **Exam Answer Template** — How to structure answers  
 
 ---
 
-## 🔗 **External Resources**
+## 🎯 Prioritization Guide
 
-- **GeeksforGeeks**: Algorithm visualizations
-- **Khan Academy**: Algorithm explanations  
-- **Leetcode**: Practice problems (similar difficulty)
-- **Your Textbook**: Recommended: "Introduction to Algorithms" (CLRS)
-- **TU Syllabus**: Check official curriculum
+### ⭐ TIER 1: MUST PREPARE (Asked 4-5 times each)
+
+| Topic | Marks | Unit | Priority |
+|-------|-------|------|----------|
+| **Infix to Postfix Conversion** | 10 | Unit-2-Stack | CRITICAL |
+| **Quick Sort + Trace** | 10 | Unit-6-Sorting | CRITICAL |
+| **Collision Resolution** | 5 | Unit-7-Searching-Hashing | CRITICAL |
+| **Tower of Hanoi** | 5 | Unit-4-Recursion | HIGH |
+| **Kruskal's Algorithm** | 5-10 | Unit-8-Trees-Graphs | CRITICAL |
+| **Dijkstra's Algorithm** | 5-10 | Unit-8-Trees-Graphs | CRITICAL |
+
+### ⭐⭐ TIER 2: IMPORTANT (Asked 3-4 times each)
+
+| Topic | Marks | Unit |
+|-------|-------|------|
+| **Merge Sort + Trace** | 10 | Unit-6-Sorting |
+| **Heap Sort** | 10 | Unit-6-Sorting |
+| **BST Insert/Delete** | 10 | Unit-8-Trees-Graphs |
+| **Prim's Algorithm** | 5-10 | Unit-8-Trees-Graphs |
+| **BFS/DFS Traversals** | 5 | Unit-8-Trees-Graphs |
+
+### ⭐⭐⭐ TIER 3: SUPPORTING (Specific appearances)
+
+| Topic | Marks | Unit |
+|-------|-------|------|
+| **Postfix Evaluation** | 5 | Unit-2-Stack |
+| **Binary Search** | 5 | Unit-7-Searching-Hashing |
+| **Fibonacci** | 5 | Unit-4-Recursion |
+| **Factorial** | 5 | Unit-4-Recursion |
 
 ---
 
-## 📝 **File Navigation**
+## 📖 How to Use This Repository
 
-**Fastest Path to Success**:
-1. Open [docs/QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md) — **5 mins to scan**
-2. Open [docs/COMPLETE_INDEX.md](docs/COMPLETE_INDEX.md) — **10 mins strategy**
-3. Pick Tier 1 topic from [solutions/](solutions/), read solution file — **30 mins deep dive**
-4. Trace example yourself — **15 mins practice**
-5. Repeat for next priority topic
+### **Scenario 1: Quick Learning (1-2 hours)**
+
+1. Read [docs/QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md) — **5 mins**
+2. Focus on **Tier 1 topics only** from [solutions/](solutions/) — **30 mins each**
+3. Review complexity tables and comparisons — **10 mins**
+
+**Result:** Understand key concepts and algorithms at high level.
+
+### **Scenario 2: Deep Learning (10-20 hours)**
+
+1. Start with [docs/COMPLETE_INDEX.md](docs/COMPLETE_INDEX.md) — **10 mins**
+2. Study [docs/STUDY_GUIDE.md](docs/STUDY_GUIDE.md) — **20 mins**
+3. Read Tier 1 & Tier 2 solution files in detail — **4-5 hours**
+4. Code implementations yourself — **3-4 hours**
+5. Trace multiple examples on paper — **2-3 hours**
+6. Solve practice questions — **2-3 hours**
+
+**Result:** Deep understanding ready for exams.
+
+### **Scenario 3: Exam Preparation (20-30 hours)**
+
+**Week 1-2:**
+- Study [docs/STUDY_GUIDE.md](docs/STUDY_GUIDE.md)
+- Read all Tier 1 & Tier 2 solutions
+- Code implementations
+- Complete practice traces
+
+**Week 3:**
+- Review [docs/COMPLETE_INDEX.md](docs/COMPLETE_INDEX.md)
+- Practice timed traces (10 mins max per question)
+- Memorize key points
+
+**Final 3 Days:**
+- Use [docs/QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md) for review
+- Time yourself on sample exam questions
+- Focus only on Tier 1 weak areas
+- Practice answer formatting
+
+### **Scenario 4: Last-Minute Revision (30 mins)**
+
+1. Open [docs/QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md)
+2. Review formulas and key points (15 mins)
+3. Do 1-2 quick trace examples (15 mins)
+
+**Note:** This is NOT sufficient for exam; used only as refresher!
 
 ---
 
-## 👤 **About The Creator**
+## 🏆 Success Tips
 
-**Suman Kushwaha** — Computer Science & IT Student | Cybersecurity & AI Enthusiast | Full Stack Developer
+1. **Master the Traces** — Spend 70% time on tracing, 30% on theory
+2. **Understand Complexity** — Know WHY each algorithm is fast/slow
+3. **Practice Coding** — Type code yourself, don't just read
+4. **Compare Algorithms** — Know WHEN to use which algorithm
+5. **Time Management** — Quick Sort & Dijkstra = highest value
+6. **Partial Marks Strategy** — Correct approach gets marks even if trace incomplete
+7. **Answer Format** — Use proper pseudocode and structure in exam
+8. **Review Regularly** — Spend 15 mins daily reviewing, not one marathon session
+
+---
+
+## 👤 About the Creator
+
+**Suman Kushwaha**  
+Computer Science & IT Student | Cybersecurity & AI Enthusiast | Full Stack Developer
 
 📍 **Location:** Nepal  
 📧 **Email:** kushwahasuman.com.np@gmail.com  
@@ -275,14 +237,116 @@ These solutions are created for **educational purposes only** based on:
 C | C++ | PHP | Laravel | JavaScript | HTML/CSS | MySQL | Git/GitHub
 
 **GitHub Profiles:**
-- 🔗 [Codewith-suman](https://github.com/Codewith-suman)
-- 🔗 [Kushwaha-suman](https://github.com/Kushwaha-suman)
+- 🔗 [Codewith-suman](https://github.com/Codewith-suman) (Main account)
+- 🔗 [Kushwaha-suman](https://github.com/Kushwaha-suman) (Secondary account)
 
-**Social Media:**
+**Connect on Social Media:**
 - 📘 [Facebook](https://www.facebook.com/suman.kushwaha.867629)
 - 📷 [Instagram](https://www.instagram.com/sumankushwaha333/)
+- 💼 [LinkedIn](#) (Coming soon)
 
 [View Full Profile →](docs/ABOUT_ME.md)
-#   D S A - 3 t h - s e m e s t e r - s t u d y - m a t e r i a l - w i t h - s o l u t i o n s 
- 
- 
+
+---
+
+## 🤝 Contributing & Support
+
+### If This Helped You! ⭐
+
+Please consider:
+- **⭐ Star** this repository to show support
+- **📢 Share** with your classmates
+- **👤 Follow** on GitHub for updates
+- **💬 Provide feedback** via email
+
+### Report Issues
+
+Found a mistake or have suggestions?  
+- **Email:** kushwahasuman.com.np@gmail.com
+- **GitHub Issues:** [Create an issue](https://github.com/Kushwaha-suman/DSA-3th-semester-study-material-with-solutions/issues)
+
+### Contributing
+
+Want to improve this repository?
+1. Fork the repository
+2. Make your improvements
+3. Submit a pull request
+4. Your contributions are welcome! 🎉
+
+---
+
+## 📋 Exam Overview
+
+**Total: 75 Marks | Duration: 3 Hours**
+
+```
+Part A: Long Questions (30 marks)
+├── 3 questions × 10 marks each
+├── ~30 mins recommended per question
+└── Must prepare: Infix→Postfix, Quick Sort, MST, BST
+
+Part B: Short Questions (45 marks)
+├── 9 questions × 5 marks each
+├── ~5 mins per question
+└── Must prepare: All listed Tier 1 & 2 topics
+```
+
+---
+
+## 📚 Recommended External Resources
+
+| Resource | Purpose | Link |
+|----------|---------|------|
+| **GeeksforGeeks** | Algorithm visualizations | [Visit →](https://www.geeksforgeeks.org/) |
+| **Khan Academy** | Algorithm explanations | [Visit →](https://www.khanacademy.org/) |
+| **Leetcode** | Practice similar problems | [Visit →](https://leetcode.com/) |
+| **CLRS Textbook** | Deep formal understanding | [Amazon Link](https://www.amazon.com/) |
+| **TU Syllabus** | Official curriculum | [Visit →](#) |
+
+---
+
+## ⚖️ License & Disclaimer
+
+These solutions are created for **educational purposes only** based on:
+- Official TU CSIT question papers (2074-2081)
+- Standard DSA textbooks
+- Academic resources and best practices
+
+**Please use responsibly:**
+- ✅ Use as study aids
+- ✅ Verify solutions independently
+- ✅ Practice coding implementations
+- ✅ Understand concepts, don't just memorize
+- ✅ Reference original textbooks for deeper learning
+- ❌ Don't plagiarize or submit as your own work
+
+---
+
+## 📞 Quick Links
+
+| Document | Purpose |
+|----------|---------|
+| [START_HERE.md](docs/START_HERE.md) | Quick orientation (5 mins) |
+| [STUDY_GUIDE.md](docs/STUDY_GUIDE.md) | Complete roadmap |
+| [QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md) | Formulas cheat sheet |
+| [COMPLETE_INDEX.md](docs/COMPLETE_INDEX.md) | Full topic index |
+| [FAQ.md](docs/FAQ.md) | Common Q&A |
+| [ABOUT_ME.md](docs/ABOUT_ME.md) | Creator info |
+
+---
+
+## 🎯 Next Steps
+
+1. **Start with:** [docs/START_HERE.md](docs/START_HERE.md)
+2. **Follow:** [docs/STUDY_GUIDE.md](docs/STUDY_GUIDE.md)
+3. **Learn:** Browse [solutions/](solutions/) by unit
+4. **Revise:** Use [docs/QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md)
+
+**Good luck with your exams! 🚀**
+
+---
+
+**Last Updated:** April 2026  
+**Repository:** [github.com/Kushwaha-suman/DSA-3th-semester-study-material-with-solutions](https://github.com/Kushwaha-suman/DSA-3th-semester-study-material-with-solutions)  
+**License:** MIT (for educational use)  
+**Suitable For:** TU CSIT Students preparing for exams
